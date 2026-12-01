@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rails to Resilience, COP31 Side Event Case Study — Global Premium Events</title>
+<meta name="description" content="How Global Premium Events and TCDD Teknik organised “Rails to Resilience”, a COP31 side event on low-carbon railway transport for Uganda and the East African Corridor, at the Uganda Pavilion in Antalya.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Global Premium Events">
+<meta property="og:title" content="Rails to Resilience, COP31 Side Event Case Study — Global Premium Events">
+<meta property="og:description" content="How Global Premium Events and TCDD Teknik organised “Rails to Resilience”, a COP31 side event on low-carbon railway transport for Uganda and the East African Corridor, at the Uganda Pavilion in Antalya.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rails to Resilience, COP31 Side Event Case Study — Global Premium Events">
+<meta name="twitter:description" content="How Global Premium Events and TCDD Teknik organised “Rails to Resilience”, a COP31 side event on low-carbon railway transport for Uganda and the East African Corridor, at the Uganda Pavilion in Antalya.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Event","name":"Rails to Resilience: Low-Carbon Railway Transport for Uganda and the East African Corridor","startDate":"2026-11-19T16:00+03:00","endDate":"2026-11-19T17:00+03:00",
+ "location":{"@type":"Place","name":"Uganda Pavilion, Antalya Expo Center","address":{"@type":"PostalAddress","addressLocality":"Antalya","addressCountry":"TR"}},
+ "organizer":[{"@type":"Organization","name":"Global Premium Events"},{"@type":"Organization","name":"TCDD Teknik"}],
+ "description":"COP31 side event organised by Global Premium Events in partnership with TCDD Teknik."}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy: #16294F;
+    --blue: #2C4E86;
+    --blue-mid: #45659B;
+    --ink: #1B1E24;
+    --ink-dim: #5B6270;
+    --line: #DDE3EC;
+    --panel: #F4F6FA;
+    --bg: #FFFFFF;
+    --gold: #A9832E;
+    --gold-light: #C3A86D;
+    --gold-dark: #8E6E27;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter', Arial, sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .serif{ font-family:'Source Serif 4', Georgia, serif; }
+
+  .wrap{
+    max-width:1080px;
+    margin:0 auto;
+    padding:0 32px;
+  }
+
+  header.top{ border-bottom:1px solid var(--line); }
+  .top-inner{
+    max-width:1080px;
+    margin:0 auto;
+    padding:22px 32px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  .brand{
+    font-family:'Source Serif 4', serif;
+    font-weight:600;
+    font-size:17px;
+    color:var(--navy);
+    text-decoration:none;
+  }
+  .brand span{ color:var(--gold); }
+  .back-link{
+    font-size:13px;
+    color:var(--ink-dim);
+    text-decoration:none;
+    border:1px solid var(--line);
+    padding:8px 14px;
+    border-radius:2px;
+    transition:border-color .2s ease, color .2s ease;
+  }
+  .back-link:hover{ border-color:var(--blue-mid); color:var(--navy); }
+
+  /* HERO */
+  .hero{
+    position:relative;
+    padding:60px 0 44px;
+    overflow:hidden;
+  }
+  .hero-watermark{
+    position:absolute;
+    top:-64px;
+    right:-18px;
+    font-family:'Source Serif 4', serif;
+    font-size:280px;
+    font-weight:600;
+    color:var(--gold);
+    opacity:0.05;
+    line-height:1;
+    pointer-events:none;
+    user-select:none;
+    z-index:0;
+  }
+  .hero-kicker{
+    position:relative;
+    z-index:1;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:var(--blue);
+    font-size:13px;
+    margin-bottom:22px;
+    font-weight:500;
+  }
+  .hero-kicker .rule{ width:36px; height:1px; background:var(--blue-mid); }
+  h1.hero-title{
+    position:relative;
+    z-index:1;
+    font-family:'Source Serif 4', serif;
+    font-size:clamp(32px, 4.2vw, 46px);
+    line-height:1.15;
+    font-weight:600;
+    margin:0 0 16px;
+    max-width:20ch;
+    color:var(--navy);
+  }
+  .hero-tagline{
+    position:relative;
+    z-index:1;
+    font-family:'Source Serif 4', serif;
+    font-size:17px;
+    font-style:italic;
+    font-weight:500;
+    color:var(--blue);
+    margin:0 0 24px;
+    max-width:52ch;
+  }
+  .hero-meta{
+    position:relative;
+    z-index:1;
+    font-size:12.5px;
+    font-weight:600;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:var(--ink-dim);
+    margin:0 0 26px;
+  }
+  .hero-sub{
+    position:relative;
+    z-index:1;
+    font-size:15.5px;
+    color:var(--ink-dim);
+    line-height:1.75;
+    margin:0;
+    max-width:70ch;
+  }
+
+  /* HERO BANNER PHOTO */
+  .hero-banner{
+    position:relative;
+    height:440px;
+    overflow:hidden;
+  }
+  .hero-banner img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+  }
+  .hero-banner-caption{
+    position:absolute;
+    left:0; right:0; bottom:0;
+    padding:40px 32px 20px;
+    background:linear-gradient(0deg, rgba(10,18,38,0.78), rgba(10,18,38,0));
+    color:#fff;
+    font-size:13px;
+    letter-spacing:0.02em;
+  }
+  @media (max-width:700px){ .hero-banner{ height:260px; } }
+
+  /* RECOGNITION STRIP */
+  .recognition{ padding:56px 0 10px; border-bottom:1px solid var(--line); }
+  .recognition-split{
+    display:grid;
+    grid-template-columns:1fr 260px;
+    gap:40px;
+    align-items:start;
+  }
+  .recognition-note{
+    margin:0;
+    font-size:14.5px;
+    color:var(--ink-dim);
+    line-height:1.7;
+    max-width:74ch;
+  }
+  .letter-frame{
+    border:1px solid var(--line);
+    padding:10px;
+    background:#fff;
+    box-shadow:0 12px 28px rgba(22,41,79,0.10);
+  }
+  .letter-frame img{ width:100%; display:block; }
+  .letter-caption{
+    margin:10px 0 0;
+    font-size:11px;
+    color:var(--ink-dim);
+    text-align:center;
+    line-height:1.5;
+  }
+  @media (max-width:760px){
+    .recognition-split{ grid-template-columns:1fr; }
+    .letter-frame{ max-width:260px; }
+  }
+
+  /* GLOBAL VISIBILITY — NASDAQ */
+  .visibility{ padding:0; }
+  .vis-split{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    border:1px solid var(--line);
+  }
+  .vis-photo{ position:relative; min-height:400px; overflow:hidden; }
+  .vis-photo img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .vis-panel{
+    background:var(--navy);
+    color:#fff;
+    padding:52px 48px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+  .vis-panel .hero-kicker{ color:#9FB2D9; }
+  .vis-panel .hero-kicker .rule{ background:var(--gold); }
+  .vis-panel h2{
+    font-family:'Source Serif 4', serif;
+    font-size:25px;
+    font-weight:600;
+    color:#fff;
+    margin:0 0 16px;
+  }
+  .vis-panel p{ font-size:14.5px; color:#C7D1E3; margin:0 0 18px; line-height:1.7; }
+  .vis-stat{
+    display:flex;
+    gap:28px;
+    margin:6px 0 20px;
+  }
+  .vis-stat div{ display:flex; flex-direction:column; }
+  .vis-stat b{
+    font-family:'Source Serif 4', serif;
+    font-size:26px;
+    font-weight:600;
+    color:var(--gold);
+  }
+  .vis-stat span{
+    font-size:10.5px;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:#9FB2D9;
+    margin-top:4px;
+  }
+  .vis-credit{ font-size:11.5px; color:#7F93B8; margin:0; }
+  @media (max-width:800px){
+    .vis-split{ grid-template-columns:1fr; }
+    .vis-photo{ min-height:280px; }
+  }
+  .people-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:32px;
+    padding-bottom:52px;
+  }
+  .people-card{ border-top:2px solid var(--gold); padding-top:16px; }
+  .people-name{
+    font-family:'Source Serif 4', serif;
+    font-size:17px;
+    font-weight:600;
+    color:var(--navy);
+    margin:0 0 8px;
+  }
+  .people-role{
+    font-size:12px;
+    color:var(--ink-dim);
+    line-height:1.6;
+  }
+  .people-org{
+    font-size:11.5px;
+    font-weight:600;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:var(--blue-mid);
+    margin-top:6px;
+  }
+  @media (max-width:760px){ .people-grid{ grid-template-columns:1fr; gap:28px; } }
+
+  /* STAT BAND */
+  .stat-band{ background:var(--navy); color:#fff; }
+  .stat-inner{
+    max-width:1080px;
+    margin:0 auto;
+    padding:54px 32px;
+    display:grid;
+    grid-template-columns:auto 1fr;
+    gap:44px;
+    align-items:center;
+  }
+  .stat-number-wrap{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    padding-right:44px;
+    border-right:1px solid rgba(255,255,255,0.16);
+  }
+  .stat-number{
+    font-family:'Source Serif 4', serif;
+    font-size:56px;
+    font-weight:600;
+    color:#fff;
+    line-height:1;
+    white-space:nowrap;
+    transition:transform .35s ease;
+  }
+  .stat-band:hover .stat-number{ transform:scale(1.05); }
+  .stat-unit{
+    display:block;
+    margin-top:10px;
+    font-size:11.5px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--gold);
+    font-family:'Inter', sans-serif;
+  }
+  .stat-text{ font-size:15.5px; color:#C7D1E3; max-width:56ch; line-height:1.7; }
+  .stat-text b{ color:#fff; font-weight:600; }
+  @media (max-width:600px){
+    .stat-inner{ grid-template-columns:1fr; gap:24px; padding:40px 32px; }
+    .stat-number-wrap{ padding-right:0; padding-bottom:22px; border-right:none; border-bottom:1px solid rgba(255,255,255,0.16); }
+  }
+
+  /* SECTION HEAD */
+  .sec-head{ max-width:640px; margin-bottom:32px; }
+  .sec-head h2{
+    font-family:'Source Serif 4', serif;
+    font-size:25px;
+    margin:0 0 10px;
+    font-weight:600;
+    color:var(--navy);
+  }
+  .sec-head p{ margin:0; color:var(--ink-dim); font-size:14.5px; line-height:1.65; }
+
+  /* BY THE NUMBERS */
+  .numbers{ padding:64px 0 10px; border-bottom:1px solid var(--line); }
+  .bn-highlights{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:16px;
+    margin-bottom:44px;
+  }
+  .bn-hl{
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:22px 20px;
+    background:var(--panel);
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  }
+  .bn-hl:hover{
+    transform:translateY(-4px);
+    box-shadow:0 16px 32px rgba(22,41,79,0.10);
+    border-color:var(--navy);
+    background:#fff;
+  }
+  .bn-hl-num{
+    font-family:'Source Serif 4', serif;
+    font-size:clamp(26px, 3vw, 32px);
+    font-weight:600;
+    background:linear-gradient(100deg, var(--navy) 0%, var(--blue) 55%, var(--gold-dark) 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    line-height:1.1;
+  }
+  .bn-hl-label{
+    font-size:12.5px;
+    color:var(--ink-dim);
+    line-height:1.45;
+  }
+  .bn-highlights > .reveal:nth-child(1){ transition-delay:0s; }
+  .bn-highlights > .reveal:nth-child(2){ transition-delay:.06s; }
+  .bn-highlights > .reveal:nth-child(3){ transition-delay:.12s; }
+  .bn-highlights > .reveal:nth-child(4){ transition-delay:.18s; }
+  .bn-highlights > .reveal:nth-child(5){ transition-delay:.24s; }
+  .bn-highlights > .reveal:nth-child(6){ transition-delay:.3s; }
+  .bn-highlights > .reveal:nth-child(7){ transition-delay:.36s; }
+  .bn-highlights > .reveal:nth-child(8){ transition-delay:.42s; }
+  .bn-detail-label{
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--blue);
+    margin:0 0 8px;
+  }
+  @media (max-width:900px){
+    .bn-highlights{ grid-template-columns:repeat(2, 1fr); }
+  }
+  @media (max-width:520px){
+    .bn-highlights{ grid-template-columns:1fr; }
+  }
+  .bn-columns{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:0 56px;
+    padding-bottom:56px;
+  }
+  .bn-group-title{
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin:0 0 18px;
+  }
+  .bn-list{ list-style:none; margin:0 0 8px; padding:0; }
+  .bn-list li{
+    display:flex;
+    gap:14px;
+    padding:13px 0;
+    border-top:1px solid var(--line);
+    font-size:14px;
+    color:var(--ink-dim);
+    line-height:1.55;
+  }
+  .bn-list li:last-child{ border-bottom:1px solid var(--line); }
+  .bn-num{
+    font-family:'Source Serif 4', serif;
+    font-weight:600;
+    color:var(--navy);
+    flex-shrink:0;
+    min-width:1ch;
+  }
+  @media (max-width:760px){ .bn-columns{ grid-template-columns:1fr; gap:0; } }
+
+  /* MORE MOMENTS STRIP */
+  .moments{ padding:64px 0 20px; border-top:1px solid var(--line); }
+  /* MOMENTS — modern rounded autoplay carousel */
+  .mission-carousel{ position:relative; }
+  .mc-track{
+    display:flex;
+    gap:20px;
+    overflow-x:auto;
+    scroll-snap-type:x mandatory;
+    scrollbar-width:none;
+    -ms-overflow-style:none;
+    padding-bottom:2px;
+  }
+  .mc-track::-webkit-scrollbar{ display:none; }
+  .mc-card{
+    position:relative;
+    flex:0 0 calc(25% - 15px);
+    scroll-snap-align:start;
+    aspect-ratio:4/3;
+    border-radius:16px;
+    overflow:hidden;
+    background:#0d1b33;
+    display:block;
+    text-decoration:none;
+    box-shadow:0 10px 26px rgba(22,41,79,0.10);
+    transition:transform .35s ease, box-shadow .35s ease;
+  }
+  .mc-card:hover{ transform:translateY(-5px); box-shadow:0 20px 40px rgba(22,41,79,0.18); }
+  .mc-card img{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform .5s ease;
+  }
+  .mc-card:hover img{ transform:scale(1.07); }
+  .mc-cap{
+    position:absolute;
+    left:14px; right:14px; bottom:14px;
+    background:rgba(22,41,79,0.42);
+    -webkit-backdrop-filter:blur(12px) saturate(140%);
+    backdrop-filter:blur(12px) saturate(140%);
+    border:1px solid rgba(255,255,255,0.26);
+    border-radius:10px;
+    padding:11px 14px;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+    z-index:1;
+  }
+  .mc-cap span{ font-size:10.5px; letter-spacing:0.06em; text-transform:uppercase; color:var(--gold-light); font-weight:600; }
+  .mc-cap b{ font-family:'Source Serif 4', serif; font-size:13.5px; font-weight:600; }
+  .mc-nav{ display:flex; align-items:center; justify-content:center; gap:14px; margin-top:20px; }
+  .mc-btn{
+    width:36px; height:36px; border-radius:50%; border:1px solid var(--line); background:#fff;
+    display:flex; align-items:center; justify-content:center; cursor:pointer; color:var(--navy);
+    transition:all .3s ease; flex-shrink:0; font-size:16px;
+  }
+  .mc-btn:hover{ background:var(--panel); border-color:var(--navy); transform:scale(1.06); }
+  .mc-dots{ display:flex; gap:7px; align-items:center; }
+  .mc-dots .mc-dot{ width:7px; height:7px; border-radius:50%; background:var(--line); cursor:pointer; transition:all .3s ease; border:none; padding:0; }
+  .mc-dots .mc-dot.active{ background:var(--blue); width:20px; border-radius:4px; }
+  @media (max-width:900px){
+    .mc-card{ flex-basis:calc(50% - 10px); }
+  }
+  @media (max-width:560px){
+    .mc-card{ flex-basis:82%; }
+  }
+
+  /* DISTINGUISHED ATTENDEES (under moments strip) */
+  .attendees-head{
+    margin:0 0 24px;
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+  }
+
+  /* OBJECTIVES SPLIT */
+  .objectives{ padding:64px 0; }
+  .obj-split{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    border:1px solid var(--line);
+  }
+  .obj-photo{ position:relative; min-height:420px; overflow:hidden; }
+  .obj-photo img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .obj-panel{
+    background:var(--navy);
+    color:#fff;
+    padding:52px 48px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+  .obj-panel h2{
+    font-family:'Source Serif 4', serif;
+    font-size:26px;
+    font-weight:600;
+    color:#fff;
+    margin:0 0 16px;
+  }
+  .obj-panel .obj-lead{ font-size:14.5px; color:#C7D1E3; margin:0 0 22px; line-height:1.65; }
+  .obj-list{ list-style:none; margin:0 0 30px; padding:0; display:grid; gap:16px; }
+  .obj-list li{
+    display:flex;
+    gap:14px;
+    font-size:14.5px;
+    color:#E4E9F2;
+    line-height:1.6;
+  }
+  .obj-list .ob-num{
+    font-family:'Source Serif 4', serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+  }
+  .cta-btn{
+    align-self:flex-start;
+    background:var(--gold);
+    color:var(--navy);
+    border:none;
+    padding:14px 24px;
+    font-family:'Inter', sans-serif;
+    font-weight:600;
+    font-size:13.5px;
+    border-radius:2px;
+    cursor:pointer;
+    transition:background-color .3s ease, transform .3s ease;
+    text-decoration:none;
+    display:inline-block;
+  }
+  .cta-btn:hover{ background:#c49b3f; transform:translateY(-3px); }
+  @media (max-width:800px){
+    .obj-split{ grid-template-columns:1fr; }
+    .obj-photo{ min-height:280px; }
+  }
+
+  /* CTA FOOTER */
+  footer.cta{ padding:20px 0 60px; }
+  .cta-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:24px;
+    border-top:1px solid var(--line);
+    padding-top:44px;
+  }
+  .cta-inner h3{
+    font-family:'Source Serif 4', serif;
+    font-size:23px;
+    margin:0;
+    font-weight:600;
+    color:var(--navy);
+    max-width:26ch;
+  }
+  .cta-inner .cta-btn2{
+    background:var(--navy);
+    color:#fff;
+    border:none;
+    padding:15px 26px;
+    font-family:'Inter', sans-serif;
+    font-weight:600;
+    font-size:14px;
+    border-radius:2px;
+    cursor:pointer;
+    transition:background-color .3s ease, transform .3s ease, box-shadow .3s ease;
+    text-decoration:none;
+    display:inline-block;
+  }
+  .cta-inner .cta-btn2:hover{
+    background:var(--blue);
+    transform:translateY(-3px);
+    box-shadow:0 16px 32px rgba(22,41,79,0.25);
+  }
+
+  /* SITE FOOTER */
+  .site-footer{ background:var(--navy); color:#C7D1E3; padding:64px 0 0; }
+  .footer-grid{
+    display:grid;
+    grid-template-columns:1.15fr 0.95fr 1fr 1.35fr;
+    gap:32px;
+    padding-bottom:44px;
+    border-bottom:1px solid rgba(255,255,255,0.12);
+  }
+  .footer-brand{ display:flex; flex-direction:column; gap:18px; }
+  .footer-logo{ width:84px; height:84px; display:block; }
+  .footer-brand p{ font-size:13px; color:#9FACC6; line-height:1.65; max-width:30ch; margin:0; }
+  .footer-col-title{
+    font-size:11px; font-weight:600; letter-spacing:0.12em;
+    text-transform:uppercase; color:var(--gold); margin:0 0 20px;
+  }
+  .footer-contact{ list-style:none; margin:0; padding:0; display:grid; gap:13px; }
+  .footer-contact li{ font-size:14px; color:#E4E9F2; line-height:1.6; display:flex; gap:12px; }
+  .footer-contact li b{ color:#7F93B8; font-weight:600; flex-shrink:0; width:14px; }
+
+  .footer-cta-text{
+    font-size:13.5px;
+    color:#9FACC6;
+    line-height:1.65;
+    margin:0 0 14px;
+    max-width:26ch;
+  }
+  .footer-cta-link{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:0.02em;
+    color:#fff;
+    text-decoration:none;
+    border-bottom:1px solid var(--gold);
+    padding-bottom:3px;
+    transition:color .3s ease, gap .3s ease;
+  }
+  .footer-cta-link:hover{ color:var(--gold-light); gap:12px; }
+
+  .footer-relocating{ margin:10px 0 0; font-size:12px; font-style:italic; color:#8394B3; line-height:1.5; }
+  .footer-partners-list{ font-size:13px; font-weight:600; letter-spacing:0.06em; color:#E4E9F2; line-height:2; }
+  .footer-partners-list .sep{ color:var(--gold); margin:0 10px; }
+  .footer-bottom{
+    display:flex; justify-content:space-between; align-items:center;
+    flex-wrap:wrap; gap:12px; padding:22px 0; font-size:12px; color:#7F93B8;
+  }
+  @media (max-width:760px){
+    .footer-bottom{ justify-content:flex-start; }
+  }
+  @media (max-width:900px){
+    .footer-grid{ grid-template-columns:1fr 1fr; gap:36px 40px; }
+  }
+  @media (max-width:560px){
+    .footer-grid{ grid-template-columns:1fr; gap:32px; }
+  }
+
+  /* ============ ACCESSIBILITY: skip link + focus-visible ============ */
+  .skip-link{
+    position:absolute; top:-48px; left:12px; z-index:9999;
+    background:var(--navy); color:#fff; padding:12px 20px; border-radius:4px;
+    font-family:'Inter', Arial, sans-serif; font-size:14px; font-weight:600; text-decoration:none;
+    transition:top .25s ease;
+  }
+  .skip-link:focus{ top:12px; }
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible{
+    outline:2px solid var(--gold);
+    outline-offset:3px;
+    border-radius:2px;
+  }
+
+  /* ============ SCROLL PROGRESS + REVEAL/GLOW (shared with Home/About) ============ */
+  .scroll-progress{ position:fixed; top:0; left:0; width:100%; height:3px; z-index:200; background:transparent; pointer-events:none; }
+  .scroll-progress-bar{ height:100%; width:0%; background:linear-gradient(90deg, var(--gold), var(--navy)); transition:width .1s linear; }
+  @media (prefers-reduced-motion: reduce){ .scroll-progress-bar{ transition:none; } }
+  .reveal{ opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .5s ease, box-shadow .35s ease; }
+  .reveal.is-visible{ opacity:1; transform:translateY(0); }
+  .glow-card{ position:relative; overflow:hidden; }
+  .glow-card::before{
+    content:""; position:absolute; inset:0; opacity:0; transition:opacity .4s ease; pointer-events:none; z-index:0;
+    background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%), rgba(169,131,46,0.14), transparent 70%);
+  }
+  .glow-card:hover::before{ opacity:1; }
+  .glow-card > *{ position:relative; z-index:1; }
+  @media (prefers-reduced-motion: reduce){
+    .reveal{ opacity:1; transform:none; transition:none; }
+    .glow-card::before{ display:none; }
+  }
+.vip-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 32px;}
+.vip-list li{padding:14px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:3px;}
+.vip-list b{font-family:'Source Serif 4',Georgia,serif;font-size:16px;color:var(--navy);font-weight:600;}
+.vip-list span{font-size:13.5px;color:var(--ink-dim);line-height:1.45;}
+</style>
+<link rel="canonical" href="https://globalpremiumevents.com/case-study-cop31-rails-to-resilience/">
+<meta property="og:url" content="https://globalpremiumevents.com/case-study-cop31-rails-to-resilience/">
+<meta property="og:image" content="https://globalpremiumevents.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://globalpremiumevents.com/assets/og-image.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#16294F">
+<link rel="stylesheet" href="/assets/gpe.css">
+<style id="cs-partners-css">
+.partners{padding:90px 0 30px;background:#fff;}
+.cs-partners-head{max-width:760px;margin:0 auto 40px;padding:0 24px;text-align:center;}
+.cs-partners-head h2{font-family:'Source Serif 4',Georgia,serif;color:#16294F;font-size:clamp(28px,3.4vw,38px);margin:14px 0 12px;}
+.cs-partners-head p{color:#5B6270;font-size:15.5px;line-height:1.65;margin:0;}
+.marquee{position:relative;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 64px,#000 calc(100% - 64px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 64px,#000 calc(100% - 64px),transparent 100%);}
+.marquee-track{display:flex;align-items:center;gap:52px;width:max-content;animation:marquee-scroll 110s linear infinite;padding:8px 0 56px;}
+.marquee:hover .marquee-track{animation-play-state:paused;}
+.marquee-track img{width:auto;object-fit:contain;flex-shrink:0;}
+@keyframes marquee-scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+</style>
+<style>
+  /* Event palette: Rails to Resilience (navy, rail blue, climate green) */
+  :root{ --navy:#08214F; --blue:#123A7D; --blue-mid:#1A55A8; --gold:#3E9A2E; --gold-light:#7CD65C; --gold-dark:#2F7D22; --panel:#F2F6FC; --line:#DCE5F2; }
+  .rr .stat-band{ background:linear-gradient(135deg,#061A47 0%,#0B2E6E 60%,#1A55A8 100%); }
+  .rr .stat-number,.rr .hero-kicker .rule{ color:#7CD65C; }
+  .rr .hero-kicker .rule{ background:#7CD65C; }
+  .rr .hero-watermark{ color:rgba(26,85,168,.07); }
+  .rr .hero-banner{ height:520px; }
+  .rr .hero-banner img{ object-position:center 40%; }
+  .rr .hero-banner-caption{ background:linear-gradient(0deg, rgba(6,26,71,.85), rgba(6,26,71,0)); }
+  /* CEO vision */
+  .vision{ background:linear-gradient(135deg,#061A47 0%,#0B2E6E 60%,#1A55A8 100%); color:#F4F7FB; padding:88px 0; }
+  .vision-grid{ display:grid; grid-template-columns:340px 1fr; gap:64px; align-items:center; }
+  .vision-photo{ position:relative; }
+  .vision-photo img{ width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center 22%; border-radius:50%; border:4px solid #7CD65C; display:block; box-shadow:0 0 0 14px rgba(124,214,92,.12); }
+  .vision-photo figcaption{ text-align:center; margin-top:22px; font-size:14px; color:#C9D6EA; line-height:1.5; }
+  .vision-photo figcaption b{ display:block; color:#fff; font-size:17px; font-weight:600; }
+  .vision-kicker{ font:600 13px/1 'Inter',Arial,sans-serif; letter-spacing:.22em; text-transform:uppercase; color:#7CD65C; margin:0 0 18px; }
+  .vision h2{ font-family:'Source Serif 4',Georgia,serif; font-size:clamp(30px,3.6vw,46px); line-height:1.15; color:#fff; margin:0 0 22px; font-weight:600; }
+  .vision-lead{ font-size:16.5px; line-height:1.75; color:#DCE6F5; margin:0 0 30px; max-width:62ch; }
+  .vision-points{ list-style:none; padding:0; margin:0 0 34px; display:grid; gap:14px; }
+  .vision-points li{ display:grid; grid-template-columns:44px 1fr; gap:14px; align-items:start; font-size:15.5px; line-height:1.6; color:#F4F7FB; }
+  .vision-points span{ font:700 14px/1 'Inter',Arial,sans-serif; color:#08214F; background:#7CD65C; border-radius:50%; width:34px; height:34px; display:flex; align-items:center; justify-content:center; }
+  .vision-quote{ border-left:4px solid #7CD65C; padding:6px 0 6px 22px; margin:0; font-family:'Source Serif 4',Georgia,serif; font-size:clamp(22px,2.4vw,30px); line-height:1.3; color:#fff; font-style:italic; }
+  .vision-transcript{ margin-top:34px; }
+  .vision-transcript summary{ cursor:pointer; color:#7CD65C; font-weight:600; font-size:14.5px; }
+  .vision-transcript p{ font-size:15px; line-height:1.75; color:#C9D6EA; margin:14px 0 0; max-width:66ch; }
+  @media (max-width:860px){ .vision-grid{ grid-template-columns:1fr; gap:36px; } .vision-photo{ max-width:260px; margin:0 auto; } .vision{ padding:64px 0; } }
+  .people-card{ border-top:3px solid #7CD65C; }
+  .rr .mc-card{ aspect-ratio:3/4; }
+  .origin{ padding:88px 0 40px; }
+  .origin-grid{ display:grid; grid-template-columns:1fr 1.05fr; gap:56px; align-items:start; }
+  .origin h2{ font-family:'Source Serif 4',Georgia,serif; font-size:clamp(28px,3vw,40px); color:var(--navy); margin:0 0 16px; font-weight:600; line-height:1.2; }
+  .origin-lead{ color:var(--ink-dim); font-size:15.5px; line-height:1.75; margin:0 0 30px; }
+  .timeline{ list-style:none; margin:0; padding:0 0 0 28px; border-left:2px solid #DCE5F2; }
+  .timeline li{ position:relative; padding:0 0 26px; }
+  .timeline li::before{ content:""; position:absolute; left:-36px; top:3px; width:14px; height:14px; border-radius:50%; background:#fff; border:3px solid #1A55A8; }
+  .timeline li.done::before{ background:#7CD65C; border-color:#7CD65C; }
+  .timeline b{ display:block; color:var(--navy); font-size:15.5px; margin-bottom:4px; }
+  .timeline span{ display:block; font:600 11.5px/1 'Inter',Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; color:#2F7D22; margin-bottom:8px; }
+  .timeline p{ margin:0; color:var(--ink-dim); font-size:14.5px; line-height:1.65; }
+  .origin-photos{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .origin-photos figure{ margin:0; border-radius:10px; overflow:hidden; background:var(--panel); position:relative; }
+  .origin-photos img{ width:100%; height:100%; object-fit:cover; display:block; cursor:zoom-in; }
+  .origin-photos .op-wide{ grid-column:span 2; aspect-ratio:4/3; }
+  .origin-photos .op-tall{ aspect-ratio:3/4; }
+  .origin-photos figcaption{ position:absolute; left:0; right:0; bottom:0; padding:22px 12px 10px; font-size:12px; color:#fff; background:linear-gradient(transparent,rgba(6,26,71,.85)); }
+  @media (max-width:900px){ .origin-grid{ grid-template-columns:1fr; gap:36px; } .origin{ padding:64px 0 24px; } }
+
+</style>
+</head>
+<body class="rr">
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
+
+<header class="gpe-nav" id="gpeNav">
+  <div class="gpe-nav-in">
+    <a class="gpe-nav-logo" href="/" aria-label="Global Premium Events — Home"><img src="/assets/logo.webp" alt="Global Premium Events" width="44" height="44"></a>
+    <button class="gpe-nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="gpeNavLinks"><span></span><span></span><span></span></button>
+    <nav class="gpe-nav-links" id="gpeNavLinks" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about-us/">About</a>
+      <div class="gpe-dd">
+        <button class="gpe-dd-toggle" aria-expanded="false" aria-haspopup="true">Services <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <div class="gpe-dd-menu"><a href="/services/missions-partnerships/"><b>Missions, Delegations &amp; Matchmaking</b><span>Official delegations, trade missions, B2B / G2G meetings</span></a><a href="/services/exhibitions-trade-shows/"><b>Trade Shows &amp; Exhibitions</b><span>Stand design, build and full participation management</span></a><a href="/services/event-production/"><b>Corporate Event Production</b><span>Launches, conferences, ceremonies and galas</span></a><a class="gpe-dd-all" href="/services/">View all services &rarr;</a></div>
+      </div>
+      <div class="gpe-dd">
+        <button class="gpe-dd-toggle" aria-expanded="false" aria-haspopup="true">B2B Missions <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <div class="gpe-dd-menu"><a href="/missions/"><b>B2B Missions Calendar</b><span>Upcoming business missions in Africa, the Gulf, Europe and the US</span></a><a href="/africa-business-china/" lang="zh-Hans"><b>中国企业 &rarr; 非洲</b><span>For Chinese companies</span></a><a href="/africa-business-japan/" lang="ja"><b>日本企業 &rarr; アフリカ</b><span>For Japanese companies</span></a><a href="/africa-business-korea/" lang="ko"><b>한국 기업 &rarr; 아프리카</b><span>For Korean companies</span></a><a class="gpe-dd-all" href="/missions/#faq">B2B in Africa: FAQ &rarr;</a></div>
+      </div>
+      <a href="/our-work/" class="active">Our Work</a>
+      <a href="/dialogues/">Dialogues</a>
+      <a href="/inclusive-events/" class="gpe-nav-incl">Inclusive Events</a>
+      <a class="gpe-nav-cta" href="/contact-us/">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <section class="hero">
+    <div class="hero-watermark" aria-hidden="true">COP31</div>
+    <div class="hero-kicker">
+      <span class="rule"></span>
+      <span>Case Study — Climate &amp; Infrastructure</span>
+    </div>
+    <h1 class="hero-title">Rails to Resilience</h1>
+    <p class="hero-tagline">Low-carbon railway transport for Uganda and the East African Corridor.</p>
+    <p class="hero-meta">Uganda Pavilion (Blue Zone), Antalya Expo Center — COP31, 19 November 2026</p>
+    <p class="hero-sub">
+      At COP31 in Antalya, Global Premium Events organised the official side event
+      &ldquo;Rails to Resilience&rdquo; in partnership with TCDD Teknik, hosted by the Uganda Pavilion.
+      The session brought railway engineering, climate science and landscape architecture to the same
+      table to ask one question: how can East Africa build rail that is low-carbon, resilient and financeable?
+      We designed the concept and programme, curated the speakers, produced the full visual identity and
+      coordinated the session with our partner and the pavilion team.
+    </p>
+    </section>
+  </div>
+<div class="hero-banner">
+  <img src="/assets/img/cop31-group.webp" alt="Speakers, partners and guests of Rails to Resilience in front of the Uganda Pavilion backdrop, COP31 Antalya">
+  <div class="hero-banner-caption">Speakers, partners and guests at the Uganda Pavilion — COP31, Antalya</div>
+</div>
+
+<section class="vision" aria-labelledby="visionTitle">
+  <div class="wrap">
+    <div class="vision-grid">
+      <figure class="vision-photo reveal">
+        <img loading="lazy" src="/assets/img/cop31-ceo.webp" alt="Sarah Zineb Boumouja, Co-Founder and CEO of Global Premium Events">
+        <figcaption><b>Sarah Zineb Boumouja</b>Co-Founder &amp; CEO, Global Premium Events<br>Opening video message</figcaption>
+      </figure>
+      <div class="reveal">
+        <p class="vision-kicker">Opening &middot; The CEO&rsquo;s Vision</p>
+        <h2 id="visionTitle">Green taxation as a lever for low-carbon rail</h2>
+        <p class="vision-lead">
+          The session opened with a video message from our CEO. After thanking TCDD Teknik, the speakers and the
+          Uganda Pavilion, she shared one idea close to her academic background: that the way we price pollution
+          decides which transport wins. Her vision for the East African Corridor rests on three steps:
+        </p>
+        <ul class="vision-points">
+          <li><span>1</span><div><b>A fair price on pollution.</b> When pollution has a fair price, rail becomes the smarter choice for passengers and freight.</div></li>
+          <li><span>2</span><div><b>Revenue that builds the solution.</b> Green tax revenue can be reinvested in clean infrastructure, such as electrified railways.</div></li>
+          <li><span>3</span><div><b>A fair transition for Africa.</b> Well-designed green fiscal policies can attract investment and unlock climate finance, while keeping the transition fair for citizens and businesses.</div></li>
+        </ul>
+        <blockquote class="vision-quote">&ldquo;Policy and infrastructure must move on the same track.&rdquo;</blockquote>
+        <details class="vision-transcript">
+          <summary>Read the full message</summary>
+          <p>Tünaydın, good afternoon everyone. I am Sarah Zineb Boumouja, CEO of Global Premium Events. A special thanks to our partner TCDD Teknik for their amazing work, to our speakers Mr. Mustafa Özdöner, Prof. Hediye Tüydeş Yaman, Dr. Nadine Bitar Chahine and Mr. Tibet Seyhan, and to the Uganda Pavilion for hosting us.</p>
+          <p>Today I share one idea: green taxation. When pollution has a fair price, rail becomes the smarter choice, and the revenue can build clean railways. The revenue from green taxes can be reinvested in clean infrastructure, such as electrified railways. For Africa, well-designed green fiscal policies can attract investment and unlock climate finance, while keeping the transition fair for citizens and businesses.</p>
+          <p>In other words, policy and infrastructure must move on the same track. Thank you, and I wish you a fruitful discussion. See you in Ethiopia for COP32!</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="origin" aria-labelledby="originTitle">
+    <div class="origin-grid">
+      <div class="reveal">
+        <div class="hero-kicker"><span class="rule"></span><span>How It Started</span></div>
+        <h2 id="originTitle">From a first brief in Ankara to the COP31 stage</h2>
+        <p class="origin-lead">
+          The partnership began at TCDD Teknik&rsquo;s headquarters in Ankara, where our CEO was received for a first
+          working session. TCDD Teknik presented its railway capabilities, from vehicle certification and homologation
+          to maintenance, modernisation and solar power for rail, and together we shaped the idea of taking this
+          expertise to COP31, with East Africa in focus.
+        </p>
+        <ol class="timeline">
+          <li class="done"><span>Step 1 &middot; Ankara</span><b>First brief at TCDD Teknik</b><p>Presentation of TCDD Teknik&rsquo;s capabilities and first discussion of a joint COP31 side event.</p></li>
+          <li class="done"><span>Step 2 &middot; Preparation</span><b>Concept, slot and speakers</b><p>Theme and programme built with TCDD Teknik, official slot secured at the Uganda Pavilion, speakers confirmed from METU, IFLA Middle East and Neti Engineering.</p></li>
+          <li class="done"><span>Step 3 &middot; Visibility</span><b>Identity and communication</b><p>Poster, invitations, A4 programme, screen visuals, promotional videos and the CEO&rsquo;s opening video message.</p></li>
+          <li class="done"><span>Step 4 &middot; Antalya, 19 November 2026</span><b>Rails to Resilience at COP31</b><p>One hour of contributions, panel discussion and Q&amp;A at the Uganda Pavilion, Blue Zone.</p></li>
+        </ol>
+      </div>
+      <div class="origin-photos reveal">
+        <figure class="op-wide"><img loading="lazy" src="/assets/img/tcdd-brief-presentation.webp" alt="TCDD Teknik presenting its railway vehicle certification capabilities to Global Premium Events, Ankara" data-lightbox><figcaption>TCDD Teknik presents its railway capabilities, Ankara</figcaption></figure>
+        <figure class="op-tall"><img loading="lazy" src="/assets/img/tcdd-brief-hq.webp" alt="Sarah Zineb Boumouja at the TCDD Teknik headquarters, Ankara" data-lightbox><figcaption>At TCDD Teknik headquarters</figcaption></figure>
+        <figure class="op-tall"><img loading="lazy" src="/assets/img/tcdd-brief-meeting.webp" alt="Working session with the TCDD Teknik team, Ankara" data-lightbox><figcaption>First working session</figcaption></figure>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="stat-band">
+  <div class="stat-inner">
+    <div class="stat-number-wrap">
+      <div class="stat-number">4</div>
+      <span class="stat-unit">Expert voices, one corridor</span>
+    </div>
+    <div class="stat-text">
+      Railway industry, academia, landscape architecture and engineering consulting &mdash; TCDD Teknik, METU,
+      IFLA Middle East and Neti Engineering &mdash; <b>in one hour on how East Africa can move people and goods with less carbon</b>.
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <section class="numbers">
+    <div class="sec-head">
+      <h2>What We Delivered</h2>
+      <p>From the first idea to the moment the panel took the stage, planned and coordinated by Global Premium Events with TCDD Teknik.</p>
+    </div>
+    <div class="bn-highlights">
+      <div class="bn-hl reveal glow-card"><span class="bn-hl-num">01</span><span class="bn-hl-label">Event concept and theme, aligned with the COP31 transport agenda</span></div>
+      <div class="bn-hl reveal glow-card"><span class="bn-hl-num">02</span><span class="bn-hl-label">Official side-event slot at the Uganda Pavilion, Blue Zone</span></div>
+      <div class="bn-hl reveal glow-card"><span class="bn-hl-num">03</span><span class="bn-hl-label">Partnership with TCDD Teknik and speaker curation across four institutions</span></div>
+      <div class="bn-hl reveal glow-card"><span class="bn-hl-num">04</span><span class="bn-hl-label">Full visual identity: poster, invitations, A4 programme and screen visuals</span></div>
+      <div class="bn-hl reveal glow-card"><span class="bn-hl-num">05</span><span class="bn-hl-label">Promotional videos and the CEO&rsquo;s opening video message</span></div>
+      <div class="bn-hl reveal glow-card"><span class="bn-hl-num">06</span><span class="bn-hl-label">Coordination with the partner and pavilion team, including the technical rehearsal</span></div>
+    </div>
+    <p class="bn-detail-label">The programme &middot; 19 November 2026, 16:00 &ndash; 17:00</p>
+    <div class="bn-columns">
+      <div>
+        <p class="bn-group-title">Opening and keynote contributions</p>
+        <ul class="bn-list">
+          <li><span class="bn-num">16:00</span> Welcome by the moderator and opening video message from Sarah Zineb Boumouja, CEO, Global Premium Events</li>
+          <li><span class="bn-num">16:05</span> Railway solutions from T&uuml;rkiye to Africa &mdash; Mr. Mustafa &Ouml;zd&ouml;ner, TCDD Teknik</li>
+          <li><span class="bn-num">16:15</span> Climate hazards and vulnerabilities in railway transport &mdash; Prof. Dr. Hediye T&uuml;yde&#351; Yaman, METU</li>
+          <li><span class="bn-num">16:25</span> IFLA: Landscape Architecture for Climate-Resilient Infrastructure &mdash; Dr. Nadine Bitar Chahine, IFLA Middle East</li>
+        </ul>
+      </div>
+      <div>
+        <p class="bn-group-title">Discussion and close</p>
+        <ul class="bn-list">
+          <li><span class="bn-num">16:32</span> Moderated panel discussion &mdash; Mr. Tibet Seyhan, Neti Engineering Consulting</li>
+          <li><span class="bn-num">16:50</span> Q&amp;A with the audience</li>
+          <li><span class="bn-num">16:58</span> Closing remarks</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section class="objectives">
+    <div class="obj-split">
+      <div class="obj-photo">
+        <img loading="lazy" src="/assets/img/cop31-panel.webp" alt="Panel discussion at the Uganda Pavilion during Rails to Resilience, COP31">
+      </div>
+      <div class="obj-panel">
+        <h2>Objectives</h2>
+        <p class="obj-lead">The side event had three objectives:</p>
+        <ul class="obj-list">
+          <li><span class="ob-num">01</span> Put low-carbon rail for Uganda and the East African Corridor on the COP31 agenda</li>
+          <li><span class="ob-num">02</span> Connect Turkish railway expertise with African decision-makers, researchers and partners</li>
+          <li><span class="ob-num">03</span> Link climate resilience, design and financing, so that policy and infrastructure move together</li>
+        </ul>
+        <a class="cta-btn" href="mailto:info@globalpremiumevents.com">Talk to our team</a>
+      </div>
+    </div>
+  </section>
+  <section class="moments">
+    <div class="sec-head">
+      <h2>Captured Moments</h2>
+      <p>From the first brief in Ankara to the panel on stage, the audience at the Uganda Pavilion and the speakers after the session.</p>
+    </div>
+    <div class="mission-carousel">
+      <div class="mc-track" id="momentsTrack">
+      <div class="mc-card">
+        <img loading="lazy" src="/assets/img/tcdd-brief-ceo.webp" alt="Sarah Zineb Boumouja at the first working session with TCDD Teknik, Ankara">
+        <div class="mc-cap"><span>Ankara</span><b>The first brief with TCDD Teknik</b></div>
+      </div>
+      <div class="mc-card">
+        <img loading="lazy" src="/assets/img/cop31-audience.webp" alt="Mr. Mustafa Özdöner presenting TCDD Teknik's solar power plants to the audience at the Uganda Pavilion">
+        <div class="mc-cap"><span>TCDD Teknik</span><b>Railway solutions from T&uuml;rkiye to Africa</b></div>
+      </div>
+      <div class="mc-card">
+        <img loading="lazy" src="/assets/img/cop31-panel.webp" alt="Panel discussion with the four speakers, Rails to Resilience">
+        <div class="mc-cap"><span>Panel discussion</span><b>Moderated by Mr. Tibet Seyhan</b></div>
+      </div>
+      <div class="mc-card">
+        <img loading="lazy" src="/assets/img/cop31-speakers.webp" alt="The four speakers of Rails to Resilience in front of the event screen">
+        <div class="mc-cap"><span>Speakers</span><b>TCDD Teknik, METU, IFLA Middle East, Neti Engineering</b></div>
+      </div>
+      <div class="mc-card">
+        <img loading="lazy" src="/assets/img/cop31-group.webp" alt="Speakers, partners and guests at the Uganda Pavilion">
+        <div class="mc-cap"><span>Uganda Pavilion</span><b>Speakers, partners and guests</b></div>
+      </div>
+      </div>
+    </div>
+    <div class="mc-nav">
+      <button class="mc-btn mc-prev" id="momentsPrev" aria-label="Previous photo">&#8249;</button>
+      <div class="mc-dots" id="momentsDots"></div>
+      <button class="mc-btn mc-next" id="momentsNext" aria-label="Next photo">&#8250;</button>
+    </div>
+
+    <p class="attendees-head">Speakers</p>
+    <div class="people-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+      <div class="people-card">
+        <p class="people-name">Mr. Mustafa &Ouml;zd&ouml;ner</p>
+        <p class="people-role">Chairman of the Board and General Manager</p>
+        <p class="people-org">TCDD Teknik</p>
+      </div>
+      <div class="people-card">
+        <p class="people-name">Prof. Dr. Hediye T&uuml;yde&#351; Yaman</p>
+        <p class="people-role">Professor, Department of Civil Engineering</p>
+        <p class="people-org">Middle East Technical University (METU)</p>
+      </div>
+      <div class="people-card">
+        <p class="people-name">Dr. Nadine Bitar Chahine</p>
+        <p class="people-role">President</p>
+        <p class="people-org">International Federation of Landscape Architects (IFLA) Middle East</p>
+      </div>
+      <div class="people-card">
+        <p class="people-name">Mr. Tibet Seyhan</p>
+        <p class="people-role">Company Manager, Railway Expert &mdash; Moderator</p>
+        <p class="people-org">Neti Engineering Consulting</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="cta">
+    <div class="cta-inner">
+      <h3>Planning a side event at the next COP?</h3>
+      <a class="cta-btn2" href="mailto:info@globalpremiumevents.com">Talk to our team</a>
+    </div>
+  </footer>
+
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img loading="lazy" class="footer-logo" src="/assets/logo.webp" alt="Global Premium Events">
+        <p>Structuring international missions, delegations and business matchmaking between Africa and global markets.</p>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Headquarters</div>
+        <ul class="footer-contact">
+          <li><b>T</b> +212 653512995</li>
+          <li><b>E</b> info@globalpremiumevents.com</li>
+          <li><b>A</b><span>12 Rue Dar El Beida, Hassan<br>Rabat, Morocco<span style="display:block;margin-top:6px;font-size:.78em;letter-spacing:.04em;color:#C3A86D;font-style:italic">Relocating soon &mdash; our new address will be announced shortly.</span></span></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Explore</div>
+        <ul class="gpe-foot-links">
+          <li><a href="/about-us/">About Us</a></li>
+          <li><a href="/missions/">B2B Missions</a></li>
+          <li><a href="/africa-business-japan/" lang="ja">日本 &rarr; アフリカ</a></li>
+          <li><a href="/africa-business-korea/" lang="ko">한국 &rarr; 아프리카</a></li>
+          <li><a href="/africa-business-china/" lang="zh-Hans">中国 &rarr; 非洲</a></li>
+          <li><a href="/our-work/">Our Work</a></li>
+          <li><a href="/dialogues/">Dialogues</a></li>
+          <li><a href="/services/">Services</a></li>
+          <li><a href="/inclusive-events/">Inclusive Events</a></li>
+          <li><a href="/partner-with-us/">Partner With Us</a></li>
+          <li><a href="/careers/">Careers</a></li>
+          <li><a href="/contact-us/">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Global Presence</div>
+        <div class="footer-partners-list">AFRICA <span class="sep">&bull;</span> G.C.C <span class="sep">&bull;</span> EUROPE <span class="sep">&bull;</span> U.S.A</div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Global Premium Events. All rights reserved.</span><span class="gpe-legal-links"><a href="/privacy-policy/">Privacy Policy</a> &middot; <a href="/privacy-policy/#legal-notice">Legal Notice</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var revealEls = document.querySelectorAll('.reveal');
+  if (reduceMotion) {
+    revealEls.forEach(function(el){ el.classList.add('is-visible'); });
+  } else if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('is-visible'); });
+  }
+
+  if (!reduceMotion) {
+    var glowEls = document.querySelectorAll('.glow-card');
+    glowEls.forEach(function(el){
+      el.addEventListener('mousemove', function(e){
+        var rect = el.getBoundingClientRect();
+        el.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+        el.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+      });
+    });
+  }
+
+  // Count-up animation for "By the Numbers" stat cards
+  var countEls = document.querySelectorAll('.bn-hl-num');
+  countEls.forEach(function(el){
+    var raw = el.textContent.trim();
+    var suffix = raw.replace(/[0-9,]/g, ''); // e.g. "+" in "150+"
+    var target = parseInt(raw.replace(/[^0-9]/g, ''), 10);
+    if (isNaN(target)) { return; }
+    el.setAttribute('data-target', String(target));
+    el.setAttribute('data-suffix', suffix);
+    el.textContent = reduceMotion ? raw : '0';
+  });
+
+  function formatCount(n){
+    return n.toLocaleString('en-US');
+  }
+
+  function animateCount(el){
+    var target = parseInt(el.getAttribute('data-target'), 10);
+    var suffix = el.getAttribute('data-suffix') || '';
+    if (isNaN(target)) { return; }
+    var duration = 1400;
+    var startTime = null;
+    function step(ts){
+      if (startTime === null) { startTime = ts; }
+      var progress = Math.min((ts - startTime) / duration, 1);
+      var eased = 1 - Math.pow(1 - progress, 3); // ease-out cubic
+      var current = Math.round(eased * target);
+      el.textContent = formatCount(current) + suffix;
+      if (progress < 1) {
+        window.requestAnimationFrame(step);
+      } else {
+        el.textContent = formatCount(target) + suffix;
+      }
+    }
+    window.requestAnimationFrame(step);
+  }
+
+  if (!reduceMotion && countEls.length) {
+    if ('IntersectionObserver' in window) {
+      var countIo = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if (entry.isIntersecting) {
+            animateCount(entry.target);
+            countIo.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.4 });
+      countEls.forEach(function(el){ countIo.observe(el); });
+    } else {
+      countEls.forEach(function(el){
+        el.textContent = formatCount(parseInt(el.getAttribute('data-target'), 10)) + (el.getAttribute('data-suffix') || '');
+      });
+    }
+  }
+
+  var progressBar = document.getElementById('scrollProgressBar');
+  if (progressBar) {
+    var updateProgress = function(){
+      var doc = document.documentElement;
+      var scrollTop = window.scrollY || doc.scrollTop;
+      var height = doc.scrollHeight - doc.clientHeight;
+      var pct = height > 0 ? (scrollTop / height) * 100 : 0;
+      progressBar.style.width = pct + '%';
+    };
+    var progressTicking = false;
+    window.addEventListener('scroll', function(){
+      if (!progressTicking) {
+        requestAnimationFrame(function(){ updateProgress(); progressTicking = false; });
+        progressTicking = true;
+      }
+    });
+    window.addEventListener('resize', updateProgress);
+    updateProgress();
+  }
+
+  /* Moments strip — rounded-card autoplay carousel */
+  var momentsTrack = document.getElementById('momentsTrack');
+  if (momentsTrack) {
+    var mtCards = momentsTrack.querySelectorAll('.mc-card');
+    var mtDotsWrap = document.getElementById('momentsDots');
+    var mtDots = [];
+    function mtCardStep(){
+      var first = mtCards[0];
+      var style = getComputedStyle(momentsTrack);
+      var gap = parseFloat(style.columnGap || style.gap) || 20;
+      return first.getBoundingClientRect().width + gap;
+    }
+    function mtCurrentIndex(){
+      var step = mtCardStep() || 1;
+      return Math.max(0, Math.min(mtCards.length - 1, Math.round(momentsTrack.scrollLeft / step)));
+    }
+    function mtScrollToSlide(i){
+      i = Math.max(0, Math.min(mtCards.length - 1, i));
+      momentsTrack.scrollTo({ left: i * mtCardStep(), behavior: reduceMotion ? 'auto' : 'smooth' });
+    }
+    mtCards.forEach(function(_, i){
+      var d = document.createElement('button');
+      d.className = 'mc-dot' + (i === 0 ? ' active' : '');
+      d.setAttribute('aria-label', 'Go to photo ' + (i + 1));
+      d.addEventListener('click', function(){ mtScrollToSlide(i); });
+      mtDotsWrap.appendChild(d);
+      mtDots.push(d);
+    });
+    function mtUpdateDots(){
+      var idx = mtCurrentIndex();
+      mtDots.forEach(function(d, i){ d.classList.toggle('active', i === idx); });
+    }
+    var mtScrollTicking = false;
+    momentsTrack.addEventListener('scroll', function(){
+      if (!mtScrollTicking) {
+        requestAnimationFrame(function(){ mtUpdateDots(); mtScrollTicking = false; });
+        mtScrollTicking = true;
+      }
+    });
+    var momentsPrev = document.getElementById('momentsPrev');
+    var momentsNext = document.getElementById('momentsNext');
+    if (momentsPrev) momentsPrev.addEventListener('click', function(){ mtScrollToSlide(mtCurrentIndex() - 1); });
+    if (momentsNext) momentsNext.addEventListener('click', function(){ mtScrollToSlide(mtCurrentIndex() + 1); });
+    window.addEventListener('resize', function(){ mtScrollToSlide(mtCurrentIndex()); });
+
+    if (!reduceMotion && mtCards.length > 1) {
+      var momentsTimer = null;
+      function startMomentsAutoplay(){
+        stopMomentsAutoplay();
+        momentsTimer = setInterval(function(){
+          var next = (mtCurrentIndex() + 1) % mtCards.length;
+          mtScrollToSlide(next);
+        }, 4200);
+      }
+      function stopMomentsAutoplay(){ if (momentsTimer) { clearInterval(momentsTimer); momentsTimer = null; } }
+      startMomentsAutoplay();
+      momentsTrack.addEventListener('mouseenter', stopMomentsAutoplay);
+      momentsTrack.addEventListener('mouseleave', startMomentsAutoplay);
+      momentsTrack.addEventListener('focusin', stopMomentsAutoplay);
+      momentsTrack.addEventListener('focusout', startMomentsAutoplay);
+    }
+  }
+})();
+</script>
+
+<script src="/assets/gpe.js" defer></script>
+</body>
+</html>
