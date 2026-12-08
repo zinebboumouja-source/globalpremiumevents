@@ -1487,8 +1487,6 @@ document.addEventListener('DOMContentLoaded',function(){
 .dg-btn:hover{background:var(--blue);transform:translateY(-2px)}
 .dg-btn.out{background:transparent;color:var(--navy);border:1px solid var(--navy)}
 .dg-btn.out:hover{background:var(--navy);color:#fff}
-.dg-past{margin:22px 0 0;text-align:center;font-size:14.5px;color:var(--ink-dim)}
-.dg-past a{color:var(--navy);font-weight:600}
 .dg-btn:focus-visible{outline:3px solid var(--blue-mid);outline-offset:3px}
 /* featured with poster */
 .dg-feat-poster{grid-template-columns:minmax(0,1fr)}
@@ -1504,6 +1502,28 @@ document.addEventListener('DOMContentLoaded',function(){
 .dg-prog b{display:block;font-size:14.5px;font-weight:600;line-height:1.4;color:var(--navy)}
 .dg-prog span{display:block;margin-top:3px;font-size:13.5px;line-height:1.5;color:var(--ink-dim)}
 @media (max-width:860px){.dg-info2{grid-template-columns:minmax(0,1fr)}}
+/* event cards */
+.dg-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:stretch}
+.dg-ev{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 18px 40px rgba(22,41,79,.08);transition:transform .35s ease,box-shadow .35s ease}
+.dg-ev:hover{transform:translateY(-6px);box-shadow:0 28px 56px rgba(22,41,79,.16)}
+.dg-ev:focus-visible{outline:3px solid var(--blue-mid);outline-offset:4px}
+.dg-ev-img{position:relative;display:block;background:var(--navy)}
+.dg-ev-img img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.dg-badge{align-self:flex-start;padding:7px 12px;border-radius:999px;background:#5B6B86;color:#fff;font:600 12px 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.dg-badge.up{background:#2E8BEA}
+.dg-ev-body{display:flex;flex-direction:column;gap:14px;padding:26px 28px 28px;flex:1}
+.dg-ev-t{font-family:'Source Serif 4',serif;font-weight:600;font-size:clamp(22px,2.4vw,28px);line-height:1.2;color:var(--navy)}
+.dg-ev-d{font-size:15px;line-height:1.65;color:var(--ink-dim)}
+.dg-ev-m{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dg-ev-m b{font-family:'Source Serif 4',serif;font-weight:600;font-size:18px;color:var(--navy)}
+.dg-ev-m span{font-size:13px;color:var(--ink-dim)}
+.dg-ev .dg-count span{min-width:70px;padding:10px 8px;border-radius:2px;background:var(--panel);text-align:center;display:block}
+.dg-ev .dg-count b{display:block;font-family:'Source Serif 4',serif;font-size:24px;font-weight:600;line-height:1;color:var(--navy)}
+.dg-ev .dg-count small{display:block;margin-top:4px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim)}
+.dg-ev-cta{margin-top:auto;font:600 14.5px 'Inter',sans-serif;color:var(--navy)}
+.dg-ev:hover .dg-ev-cta{color:var(--blue)}
+@media (max-width:860px){.dg-grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.dg-ev{transition:none}}
 /* pillars */
 .dg-pill{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .dg-p{background:#fff;border:1px solid var(--line);border-radius:3px;padding:34px 30px;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
@@ -1582,38 +1602,38 @@ document.addEventListener('DOMContentLoaded',function(){
       <div class="hero-kicker"><span class="rule"></span><span>Dialogues</span></div>
       <h1 class="hero-title">Conversations that shape our societies.</h1>
       <p class="hero-sub">GPE Dialogues brings leaders, experts and institutions together online, for open and accessible conversations on the issues that matter, from Morocco to the world.</p>
-      <div class="hero-ctas"><a class="btn-light" href="#next">Next dialogue &rarr;</a><a class="btn-secondary" href="#join">Take part</a></div>
+      <div class="hero-ctas"><a class="btn-light" href="#next">Our dialogues &rarr;</a><a class="btn-secondary" href="#join">Take part</a></div>
     </div>
   </section>
 
   <section class="dg-sec" id="next">
     <div class="dg-wrap">
-      <div class="dg-head"><div class="hero-kicker"><span class="rule"></span><span>Next Dialogue</span><span class="rule"></span></div><h2 lang="fr">Le patient diabétique face à son assiette</h2><p>An online masterclass with Dr Hicham Charif: how to adapt nutrition advice to the reality of Moroccan food.</p></div>
-      <article class="dg-feat dg-feat-poster">
-        <a class="dg-poster" href="/masterclass-diabete/" aria-label="Masterclass details and registration"><img src="/dialogues/masterclass-diabete-banner.webp" alt="Masterclass « Le patient diabétique face à son assiette » with Dr Hicham Charif. Saturday 12 December 2026, 8 to 10 pm, online on Zoom." width="1600" height="900" loading="lazy"></a>
-        <div class="dg-info dg-info2">
-          <div class="dg-col">
-            <div class="dg-tags"><span>Masterclass</span><span>In French</span><span>Zoom</span><span>SDG 3</span></div>
-            <h3>Diabetes &amp; nutrition, adapted to Morocco</h3>
-            <p class="dg-lede">Bread, couscous, tajine, msemen, dates and tea: Dr Hicham Charif, sports medicine, nutrition and diabetology physician, shows how to build a balanced plate without excluding everyday Moroccan food. For nurses, nursing students and health professionals.</p>
-            <div class="dg-meta"><div><b>12.12.2026</b><span>Saturday</span></div><div><b>8–10 pm</b><span>Morocco (GMT)</span></div><div><b>Online</b><span>Zoom</span></div></div>
-            <div class="dg-count" id="dgCount" aria-label="Countdown to the masterclass"><div><b data-k="d">--</b><small>Days</small></div><div><b data-k="h">--</b><small>Hours</small></div><div><b data-k="m">--</b><small>Min</small></div></div>
-            <div class="dg-acts"><a class="dg-btn" href="/masterclass-diabete/">Details &amp; registration &rarr;</a><a class="dg-btn out" href="https://wa.me/212711155758">WhatsApp &rarr;</a></div>
-          </div>
-          <div class="dg-col">
-            <h4 class="dg-ph">Programme</h4>
-            <ol class="dg-prog">
-              <li><time>01</time><div><b lang="fr">Comprendre le diabète</b><span lang="fr">Pancréas, insuline, types de diabète et facteurs de risque</span></div></li>
-              <li><time>02</time><div><b lang="fr">Dépistage et diagnostic</b><span lang="fr">Signes cliniques, glycémie à jeun, HbA1c, HGPO</span></div></li>
-              <li><time>03</time><div><b lang="fr">Le diabète au Maroc</b><span lang="fr">Pain, msemen, couscous, Ramadan et prévention</span></div></li>
-              <li><time>04</time><div><b lang="fr">Traitement</b><span lang="fr">Mesures hygiéno-diététiques, antidiabétiques oraux, insuline</span></div></li>
-              <li><time>05</time><div><b lang="fr">Complications</b><span lang="fr">Hypoglycémie, acidocétose, pied diabétique</span></div></li>
-              <li><time>06</time><div><b lang="fr">Rôle infirmier et éducation</b><span lang="fr">Surveillance, éducation nutritionnelle, suivi</span></div></li>
-            </ol>
-          </div>
-        </div>
-      </article>
-      <p class="dg-past">Previous dialogue: <a href="/leading-well/en/">Leading Well &middot; Edition 01</a>, International Men's Day, 19 November 2026.</p>
+      <div class="dg-head"><div class="hero-kicker"><span class="rule"></span><span>Our Dialogues</span><span class="rule"></span></div><h2>Upcoming and past dialogues</h2><p>Click on a dialogue to see its programme, its speakers and how to take part.</p></div>
+      <div class="dg-grid">
+        <a class="dg-ev" href="/masterclass-diabete/" aria-label="Masterclass « Le patient diabétique face à son assiette », details and registration">
+          <span class="dg-ev-img"><img src="/dialogues/masterclass-diabete-banner.webp" alt="" width="1600" height="900" loading="lazy"></span>
+          <span class="dg-ev-body">
+            <span class="dg-badge up">Upcoming</span>
+            <span class="dg-tags"><span>Masterclass</span><span>In French</span><span>Zoom</span></span>
+            <span class="dg-ev-t" lang="fr">Le patient diabétique face à son assiette</span>
+            <span class="dg-ev-d">With Dr Hicham Charif: adapting nutrition advice for diabetic patients to the reality of Moroccan food.</span>
+            <span class="dg-ev-m"><b>Sat. 12 December 2026</b><span>8–10 pm (GMT) · Online</span></span>
+            <span class="dg-count" id="dgCount" aria-label="Countdown to the masterclass"><span><b data-k="d">--</b><small>Days</small></span><span><b data-k="h">--</b><small>Hours</small></span><span><b data-k="m">--</b><small>Min</small></span></span>
+            <span class="dg-ev-cta">Details &amp; registration &rarr;</span>
+          </span>
+        </a>
+        <a class="dg-ev" href="/leading-well/en/" aria-label="Leading Well, Edition 01, programme and speakers">
+          <span class="dg-ev-img"><img src="/dialogues/leading-well-card.webp" alt="" width="1600" height="900" loading="lazy"></span>
+          <span class="dg-ev-body">
+            <span class="dg-badge">Past dialogue</span>
+            <span class="dg-tags"><span>Webinar</span><span>FR &middot; EN</span><span>SDG 3</span></span>
+            <span class="dg-ev-t">Leading Well &middot; Edition 01</span>
+            <span class="dg-ev-d">For International Men's Day, leaders, employers, young people and institutions talked openly about mental health, pressure and leadership.</span>
+            <span class="dg-ev-m"><b>Thu. 19 November 2026</b><span>9–10:30 am (GMT) · Online</span></span>
+            <span class="dg-ev-cta">See the programme &rarr;</span>
+          </span>
+        </a>
+      </div>
     </div>
   </section>
 
